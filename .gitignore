@@ -1,0 +1,47 @@
+# Root ignore for monorepo
+
+# Node
+node_modules/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env
+.env
+.env.*.local
+*.env.local
+
+# Builds
+/dist/
+/build/
+/coverage/
+.next/
+.out/
+
+# App builds
+/backend/dist/
+/frontend/.next/
+/frontend/out/
+
+# Prisma
+/prisma/*.db
+/backend/prisma/*.db
+/backend/prisma/*-journal
+/backend/coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Misc
+.vercel/
+.turbo/
+.yarn/
+.pnp*
